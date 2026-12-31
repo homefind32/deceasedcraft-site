@@ -1,0 +1,35 @@
+name: Daily release check
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check latest DeceasedCraft version on CurseForge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LATEST=$(curl -sf "https://api.cfwidget.com/minecraft/modpacks/deceasedcraft" | python3 -c "import sys,json;print(json.load(sys.stdin)['download']['display'])")
+          CURRENT=$(cat version.txt)
+          echo "Current: $CURRENT"
+          echo "Latest:  $LATEST"
+          if [ "$LATEST" = "$CURRENT" ]; then
+            echo "No new release."
+            exit 0
+          fi
+          echo "$LATEST" > version.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add version.txt
+          git commit -m "New DeceasedCraft release detected: $LATEST"
+          git push
+          gh issue create --title "New DeceasedCraft release: $LATEST" --body "CurseForge par naya version aa gaya hai: **$LATEST** (purana: $CURRENT). Site update karni hai: build.py rebuild + Cloudflare Pages redeploy. Source: https://www.curseforge.com/minecraft/modpacks/deceasedcraft/files"
