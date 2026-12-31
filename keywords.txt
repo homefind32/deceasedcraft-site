@@ -1,0 +1,49 @@
+DeceasedCraft keyword research — 31 Dec 2026
+Global volume (parent brief): ~22,200/mo for the head term cluster.
+Method: Google autocomplete via suggestqueries.google.com (client=firefox) — WORKED, not blocked —
+plus web SERP checks for: deceasedcraft modpack download / server how to install /
+curseforge 1.20.1 version / quests guide crash / vs cursed walking biohazard / wiki infection cure horde.
+
+RAW AUTOCOMPLETE (seed -> suggestions)
+deceasedcraft -> deceasedcraft, deceasedcraft wiki, deceasedcraft 6.0, deceasedcraft servers,
+  deceasedcraft guide, deceasedcraft 6.0 release date, deceasedcraft modpack, deceasedcraft discord,
+  deceasedcraft modrinth, deceasedcraft reddit
+deceasedcraft download -> deceasedcraft download, deceasedcraft download modpack,
+  deceased craft download bedrock, deceasedcraft 5.11 download, deceasedcraft 6.0 download,
+  deceasedcraft map download, deceasedcraft server download, deceasedcraft mod download,
+  deceasedcraft world download
+deceasedcraft server -> deceasedcraft servers, deceasedcraft server pack, deceasedcraft servers list,
+  deceasedcraft server files, deceasedcraft server hosting, deceasedcraft server not working,
+  deceasedcraft server ip, deceasedcraft server requirements, deceasedcraft server ram,
+  deceasedcraft server download
+deceasedcraft how -> deceasedcraft how to heal, how to break blocks, how to use radar,
+  how to repair armor, how to get mending, how to get steel
+deceasedcraft vs -> deceasedcraft vs cursed walking, deceasedcraft vs biohazard,
+  deceasedcraft vs zombiemania, deceasedcraft vs project genesis,
+  deceased craft vs cursed walking reddit, minecraft deceasedcraft vs cursed walking
+deceasedcraft modpack -> deceasedcraft modpack, modpack modrinth, modpack download, modpack index,
+  modpack server, modpack minecraft, modpack list, modpack curseforge, modpack guide,
+  deceased craft modpack bedrock
+deceasedcraft curseforge -> deceasedcraft curseforge, deceasedcraft modpack curseforge,
+  curseforge deceasedcraft urban zombie apocalypse, curseforge deceasedcraft modern zombie apocalypse
+deceasedcraft 1.20 -> deceasedcraft 1.20.1, deceasedcraft 1.20, 1.20.1 wiki, 1.20.1 forge,
+  deceased craft 1.20.1 download, tlauncher deceasedcraft 1.20.1, minecraft deceasedcraft 1.20.1
+deceasedcraft quests -> deceasedcraft quests, deceased craft quests npc, deceasedcraft survivor quests,
+  deceasedcraft check npc quests
+deceasedcraft crash -> deceasedcraft crashing, crashing on launch, crashing on world creation,
+  deceased craft crashing when creating world, deceasedcraft keeps crashing, deceasedcraft server crashing
+deceasedcraft not -> not loading world, not working, not loading, not launching, nothing spawning,
+  not healing, not responding, not spawning zombies, not creating world, nothing in wasteland
+deceasedcraft install -> deceasedcraft install, deceasedcraft install server, deceasedcraft manual install
+deceasedcraft ram -> ram allocation, ram requirements, ram, ram usage, recommended ram, server ram
+deceasedcraft wiki -> wiki, wiki villagers, wiki 6.0, wiki infection, wiki wasteland, wiki npcs,
+  wiki 2026, wikipedia, wiki money, wiki quest
+deceasedcraft bedrock -> bedrock, bedrock edition, bedrock port, bedrock download, bedrock mod,
+  minecraft bedrock, bedrock 1.21, curseforge bedrock deceasedcraft, para minecraft bedrock
+deceasedcraft aternos -> deceasedcraft aternos
+
+COUNTS: 16 seeds queried, ~110 raw suggestions, ~95 unique after dedupe.
+SERP notes: CurseForge dominates download intent; server-hosting guides dominate server intent;
+spot.gg/juked-style guides cover districts/infection/hordes; vs intent is cursed walking first,
+then biohazard/project genesis/zombiemania (NOT rlcraft). Bedrock intent is real and unfulfilled
+(no port exists) -> honest answer page. Modrinth intent real, no listing -> answered in /curseforge/ + FAQ.
